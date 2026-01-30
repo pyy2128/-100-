@@ -8,3 +8,5 @@ for i in range(1,5):
                 ls.append(i*100+j*10+k)
 print(ls)
 print(f'这几个数组成三位数的个数是{len(ls)}')
+
+# 思想，遍历所有的可能，排除不符合条件的参数。
